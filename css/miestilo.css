@@ -1,0 +1,92 @@
+#first{
+    background-color: gray;
+    padding: 50px 10px;
+    
+
+}
+.pad{
+    padding-right: 50px;
+}
+.text-center{
+    text-align: center;
+}
+
+.text-grey{
+    color: gray;
+}
+.text-naranja{
+    color: orange;
+}
+.icons1{
+    font-size: 20px;
+    color: orange;
+}
+#footer1{
+    background-color: black;
+    padding: 10px 50px;
+}
+.icons2{
+    font-size: 35px;
+}
+.hr1{
+    border-color: white;
+    border-width: 3px;
+}
+.padding-top{
+    padding-top: 50px;
+}
+.texto-negro{
+    color: black;
+}
+.navs{
+    color: black;
+}
+.texto-rojo{
+    color: red;
+}
+.nav-btn{
+    text-decoration: none !important;
+    color: gray !important;
+}
+.nav-btn2{
+    text-decoration: none !important;
+    color: red !important;
+}
+
+.pad-sections{
+    padding-top: 50px;
+}
+.pad-mini{
+    padding-top: 30px;
+}
+.img-align{
+   align-content: center;
+}
+.mini-cols{
+    background-color: gray;
+    
+    
+}
+.mini-cols2{
+    background-color: rgb(230, 229, 229);
+    
+    
+}
+.icons3{
+    font-size: 45px;
+    color: white;
+    background-color: red;
+    border-radius: 100%;
+}
+.pad-left-mini{
+    margin-left: 5px;
+}
+.pad-mini-cols{
+    padding: 20px ; 
+}
+.suse-mono {
+  font-family: "SUSE Mono", sans-serif;
+  font-optical-sizing: auto;
+  
+  font-style: normal;
+}
